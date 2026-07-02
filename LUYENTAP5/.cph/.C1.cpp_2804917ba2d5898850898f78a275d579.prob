@@ -1,0 +1,1 @@
+{"name":"Local: C1","url":"c:\\C C++ DSA\\DSA\\LUYENTAP5\\C1.cpp","tests":[{"id":1771993550034,"input":"4\n0 20 5 10\n20 0 90 50\n35 90 0 12\n10 50 12 0","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\C C++ DSA\\DSA\\LUYENTAP5\\C1.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: BT2","url":"c:\\C C++ DSA\\DSA\\THUCHANH2\\BT2.cpp","tests":[{"id":1775274097529,"input":"3\n7\n- + 2 * 3 1 9\n7\n- + 8 * 7 5 9\n3\n+ -10 -4","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\C C++ DSA\\DSA\\THUCHANH2\\BT2.cpp","group":"local","local":true}

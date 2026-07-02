@@ -1,0 +1,1 @@
+{"name":"Local: BT5","url":"c:\\C C++ DSA\\DSA\\THUCHANH1\\BT5.cpp","tests":[{"id":1773456515108,"input":"3 10\n3 5 4","output":""},{"id":1773457305384,"input":"4 1\n2 3 4 5","output":""},{"id":1773457314772,"input":"3 4\n2 2 4","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\C C++ DSA\\DSA\\THUCHANH1\\BT5.cpp","group":"local","local":true}

@@ -1,0 +1,48 @@
+#include <bits/stdc++.h>
+#define ll long long
+
+using namespace std;
+
+int par[100005], num[100005];
+
+int Find(int x){
+    if(x != par[x]){
+        par[x] = Find(par[x]);
+    }
+    return par[x];
+}
+
+void Union(int u, int v){
+    int a = Find(u), b = Find(v);
+    if(a == b) return;
+    if(num[a] < num[b]) swap(a, b);
+    par[b] = a;
+    num[a] += num[b];
+}
+
+int main(){
+    ios_base::sync_with_stdio(0);
+    cin.tie(0);
+
+    for(int i = 1; i <= 10000; ++i){
+        par[i] = i;
+        num[i] = 1;
+    }
+
+    int Q;
+    cin >> Q;
+    while(Q--){
+        int X, Y, Z;
+        cin >> X >> Y >> Z;
+
+        if(Z == 1){
+            Union(X, Y);
+        }
+        else{
+            X = Find(X), Y = Find(Y);
+            if(X == Y) cout << 1;
+            else cout << 0;
+            cout << '\n';
+        }
+    }
+}

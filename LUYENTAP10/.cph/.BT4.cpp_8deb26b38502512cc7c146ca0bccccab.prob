@@ -1,0 +1,1 @@
+{"name":"Local: BT4","url":"c:\\C C++ DSA\\DSA\\LUYENTAP10\\BT4.cpp","tests":[{"id":1775013999673,"input":"1\n1000","output":"2 22 122 202 212\n2 22 122 202 212 220 221 222 1222 2022"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\C C++ DSA\\DSA\\LUYENTAP10\\BT4.cpp","group":"local","local":true}

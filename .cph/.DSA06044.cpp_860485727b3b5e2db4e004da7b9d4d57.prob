@@ -1,0 +1,1 @@
+{"name":"Local: DSA06044","url":"c:\\C C++ DSA\\DSA\\DSA06044.cpp","tests":[{"id":1781740580690,"input":"4\n1 2 3 4","output":""},{"id":1781740596683,"input":"5\n1 2 3 4 5","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\C C++ DSA\\DSA\\DSA06044.cpp","group":"local","local":true}

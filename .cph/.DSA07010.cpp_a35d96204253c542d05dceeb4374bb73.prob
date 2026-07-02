@@ -1,0 +1,1 @@
+{"name":"Local: DSA07010","url":"c:\\C C++ DSA\\DSA\\DSA07010.cpp","tests":[{"id":1776173883589,"input":"2\n*+AB-CD\n*-A/BC-/AKL","output":"D C \nCD-\nCD- B\nCD- B A\nCD- AB+\nAB+CD-*"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\C C++ DSA\\DSA\\DSA07010.cpp","group":"local","local":true}

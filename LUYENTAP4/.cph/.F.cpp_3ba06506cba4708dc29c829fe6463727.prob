@@ -1,0 +1,1 @@
+{"name":"Local: F","url":"c:\\C C++ DSA\\DSA\\LUYENTAP4\\F.cpp","tests":[{"id":1770178261055,"input":"2\n6 4\n8 19","output":"A\nB\nAB\nBAB\nABBAB"},{"id":1770178714028,"input":"3\n5 3\n5 4\n5 5","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\C C++ DSA\\DSA\\LUYENTAP4\\F.cpp","group":"local","local":true}

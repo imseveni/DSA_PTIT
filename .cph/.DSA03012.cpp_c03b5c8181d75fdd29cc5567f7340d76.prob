@@ -1,0 +1,1 @@
+{"name":"Local: DSA03012","url":"c:\\C C++ DSA\\DSA\\DSA03012.cpp","tests":[{"id":1769273470721,"input":"3\ngeeksforgeeks\nbbbabaaacd\nbbbbb","output":""},{"id":1769274270223,"input":"1\nfiewfiwehfwei","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\C C++ DSA\\DSA\\DSA03012.cpp","group":"local","local":true}

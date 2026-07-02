@@ -1,0 +1,1 @@
+{"name":"Local: BT7","url":"c:\\C C++ DSA\\DSA\\THUCHANH1\\BT7.cpp","tests":[{"id":1773452702375,"input":"4\n0 1\n1 1\n3 2\n7 7","output":"A\nB\nBA\nBAB\nBABBA\nBABBABAB\nBABBABABBABBA\nBABBABABBABBABABBABAB"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\C C++ DSA\\DSA\\THUCHANH1\\BT7.cpp","group":"local","local":true}

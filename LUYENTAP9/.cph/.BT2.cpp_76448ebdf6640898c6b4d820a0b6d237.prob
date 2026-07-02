@@ -1,0 +1,1 @@
+{"name":"Local: BT2","url":"c:\\C C++ DSA\\DSA\\LUYENTAP9\\BT2.cpp","tests":[{"id":1774411027848,"input":"2\n[()]{}{[()()]()}\n[(])","output":""},{"id":1774411081563,"input":"1\n({}[])","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\C C++ DSA\\DSA\\LUYENTAP9\\BT2.cpp","group":"local","local":true}

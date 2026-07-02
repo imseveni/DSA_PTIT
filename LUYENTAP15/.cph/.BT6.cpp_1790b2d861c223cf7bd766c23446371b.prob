@@ -1,0 +1,1 @@
+{"name":"Local: BT6","url":"c:\\C C++ DSA\\DSA\\LUYENTAP15\\BT6.cpp","tests":[{"id":1778598276575,"input":"4\nB A B","output":"AAAA\nAAAB\nAABA\nAABB\nABAA\nABAB\nABBA\nABBB\nBAAA\nBAAB\nBABA\nBABB\nBBAA\nBBAB\nBBBA\nBBBB"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\C C++ DSA\\DSA\\LUYENTAP15\\BT6.cpp","group":"local","local":true}

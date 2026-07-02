@@ -1,0 +1,1 @@
+{"name":"Local: DSA11021","url":"c:\\C C++ DSA\\DSA\\DSA11021.cpp","tests":[{"id":1782056321912,"input":"2\n6\n10 5 1 7 40 50\n11\n30 20 15 25 23 28 40 35 33 38 45","output":"1 7 50\n15 23 28 33 38 45"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\C C++ DSA\\DSA\\DSA11021.cpp","group":"local","local":true}
