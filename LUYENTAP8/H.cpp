@@ -3,12 +3,12 @@ Cho xâu ký tự S. Nhiệm vụ của bạn là tìm độ dài dãy con lặp
 
 Input:
 
-Dòng đầu tiên đưa vào số lượng bộ test T.
-Những dòng kế tiếp đưa vào các bộ test. Mỗi bộ test gồm hai dòng: dòng đầu tiên đưa vào độ dài xâu str; dòng tiếp theo đưa vào xâu S.
+Dòng đầu tiên đưa vào số lượng bộ PassArgument T.
+Những dòng kế tiếp đưa vào các bộ PassArgument. Mỗi bộ PassArgument gồm hai dòng: dòng đầu tiên đưa vào độ dài xâu str; dòng tiếp theo đưa vào xâu S.
 T, str thỏa mãn ràng buộc: 1 ≤ T ≤ 100;  1 ≤ size(S) ≤ 100.
 Output:
 
-Đưa ra kết quả mỗi test theo từng dòng.
+Đưa ra kết quả mỗi PassArgument theo từng dòng.
 Ví dụ:
 
 Input

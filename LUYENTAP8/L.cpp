@@ -5,12 +5,12 @@ Ví dụ với bản mã M= "123" nó có thể được giải mã thành ABC (
 
 Input:
 
-Dòng đầu tiên đưa vào số lượng bộ test T.
-Những dòng kế tiếp đưa vào các bộ test. Mỗi bộ test là một xâu ký tự số M.
+Dòng đầu tiên đưa vào số lượng bộ PassArgument T.
+Những dòng kế tiếp đưa vào các bộ PassArgument. Mỗi bộ PassArgument là một xâu ký tự số M.
 T, M thỏa mãn ràng buộc: 1≤T≤100;  1≤length(M)≤40.
 Output:
 
-Đưa ra kết quả mỗi test theo từng dòng.
+Đưa ra kết quả mỗi PassArgument theo từng dòng.
 Ví dụ:
 
 Input

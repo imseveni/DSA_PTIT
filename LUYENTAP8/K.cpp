@@ -14,12 +14,12 @@ Phép lấy lặp các phần tử hoặc sắp đặt lại các phần tử đ
 
 Input:
 
-Dòng đầu tiên đưa vào số lượng bộ test T.
-Những dòng kế tiếp đưa vào các bộ test. Mỗi bộ test gồm hai phần: phần thứ nhất đưa vào N và K; dòng tiếp theo đưa vào N số của mảng A[]; các số được viết cách nhau một vài khoảng trống.
+Dòng đầu tiên đưa vào số lượng bộ PassArgument T.
+Những dòng kế tiếp đưa vào các bộ PassArgument. Mỗi bộ PassArgument gồm hai phần: phần thứ nhất đưa vào N và K; dòng tiếp theo đưa vào N số của mảng A[]; các số được viết cách nhau một vài khoảng trống.
 T, N, K, A[i] thỏa mãn ràng buộc: 1≤T≤100;  1≤N≤1000; 1≤A[i]≤100.
 Output:
 
-Đưa ra kết quả mỗi test theo từng dòng. Khi kết quả quá lớn đưa ra kết quả dưới dạng modulo với 10^9+7.
+Đưa ra kết quả mỗi PassArgument theo từng dòng. Khi kết quả quá lớn đưa ra kết quả dưới dạng modulo với 10^9+7.
 Ví dụ:
 
  
